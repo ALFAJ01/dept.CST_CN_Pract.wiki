@@ -4,13 +4,13 @@ Copy code
 import socket
 import sys
 Imports the necessary modules socket and sys for networking operations and system-specific parameters and functions.
-python
-Copy code
+""" python
 def get_byte_order():
     if sys.byteorder == 'little':
         return 'Little-endian'
     else:
         return 'Big-endian'
+"""
 Defines a function get_byte_order() that determines the byte order of the system. It checks if the byte order is little-endian or big-endian and returns the result accordingly.
 python
 Copy code
